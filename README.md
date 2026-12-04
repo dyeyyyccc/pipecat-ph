@@ -10,7 +10,7 @@ only after it shows Taglish speech recognition is good enough to build on.
 - A Taglish speech-to-text, LLM, text-to-speech pipeline on [Pipecat](https://github.com/pipecat-ai/pipecat).
 - One phone transport that works from the Philippines today, using Pipecat's
   built-in Twilio Media Streams serializer.
-- An adapter that sends transcripts to [relaydesk](https://github.com/JohnCarl-30/relaydesk)
+- An adapter that sends transcripts to [relaydesk](https://github.com/dyeyyyccc/relaydesk)
   so calls become support tickets.
 - A Langfuse eval set of Taglish calls with published accuracy numbers.
 - A compliance README covering the SIM Registration Act, telco sender ID
